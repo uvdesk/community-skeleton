@@ -8,7 +8,7 @@ This guide will walk you through all the steps necessary from setting up your se
 Overview
 -----------------
 
-We've broken this guide down into multiple sections from installing latest dependencies, to mantaining proper user permissions & file ownerships, and installing the helpdesk project using composer. You can jump right to the part most relevant to you:
+We've broken this guide down into multiple sections from installing latest dependencies, to maintaining proper user permissions & file ownerships, and installing the helpdesk project using composer. You can jump right to the part most relevant to you:
 
 * [(Optional) Upgrade to latest available Ubuntu packages](#optional-upgrade-to-latest-available-ubuntu-packages)
 * [(Optional) Create a non-root user with elevated privileges](#optional-create-a-non-root-user-with-elevated-privileges)
@@ -123,7 +123,7 @@ $ apache2 --version;
 $ php --version;
 ```
 
-With apache server installed & running, you should now be able to load web reources from your server. You can check this by accessing your server IP on your web browser.
+With apache server installed & running, you should now be able to load web resources from your server. You can check this by accessing your server IP on your web browser.
 
 (Optional) Update Apache's Document Root
 -----------------
